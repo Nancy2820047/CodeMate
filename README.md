@@ -1,7 +1,7 @@
 
-# CodeMate — Local AI Coding Assistant
+# CodeMate Local AI Coding Assistant
 
-## Project Overview
+## Overview
 
 CodeMate is a local AI-powered coding assistant developed
 for the MLOps lab assignment. It enables users to generate,
