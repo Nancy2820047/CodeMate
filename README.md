@@ -220,16 +220,3 @@ model settings, and available hardware resources.
   automatically execute it.
 - Thinking mode may increase inference latency.
 
-## Author
-
-Nancy Ahmed Mohamed
-
-Artificial Intelligence Student
-
-Nile University
-
-## Academic Purpose
-
-Developed as part of the MLOps lab assignment to
-demonstrate local LLM serving, deployment, and
-application integration.
