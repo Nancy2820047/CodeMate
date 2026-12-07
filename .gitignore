@@ -1,0 +1,43 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Gradio temporary files
+.gradio/
+gradio_cached_examples/
+flagged/
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local model files
+*.gguf
+*.safetensors
+*.bin
+
+# Testing cache
+.pytest_cache/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
